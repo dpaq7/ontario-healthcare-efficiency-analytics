@@ -1,0 +1,8 @@
+metric,value
+provincial_average_hours,1.7
+median_hospital_average_hours,1.6
+p90_hospital_average_hours,2.6
+hospital_variation_gap_hours,2.7
+share_hospitals_above_provincial_avg,0.3939393939393939
+month_over_month_change_hours,-0.40000000000000013
+reported_hospital_count,165.0

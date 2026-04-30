@@ -1,0 +1,4 @@
+wait_band,hospital_count,average_hours
+at_or_below_provincial,100,1.25
+moderately_above_provincial,36,1.99
+well_above_provincial,29,2.69

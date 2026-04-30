@@ -1,0 +1,166 @@
+hospital_name,average_hours,difference_from_provincial_hours,wait_band
+London Hlth Sciences Ctr-University Hosp,3.2,1.5000000000000002,well_above_provincial
+Cambridge Memorial Hospital,3.2,1.5000000000000002,well_above_provincial
+Windsor Regional Hospital-Metropolitan Campus,3.1,1.4000000000000001,well_above_provincial
+Sunnybrook Health Sciences Centre,3.1,1.4000000000000001,well_above_provincial
+Quinte Health - Belleville,3.0,1.3,well_above_provincial
+Queensway-Carleton Hospital,3.0,1.3,well_above_provincial
+North Bay Regional Health Centre,2.9,1.2,well_above_provincial
+Winchester District Memorial Hospital,2.9,1.2,well_above_provincial
+Kemptville District Hospital,2.9,1.2,well_above_provincial
+Brockville General Hospital,2.8,1.0999999999999999,well_above_provincial
+Children's Hospital Of Eastern Ontario,2.8,1.0999999999999999,well_above_provincial
+Peterborough Regional Health Centre,2.8,1.0999999999999999,well_above_provincial
+Windsor Regional Hospital - Ouellette Campus,2.7,1.0000000000000002,well_above_provincial
+Brant Community Healthcare Sys-Brantford,2.7,1.0000000000000002,well_above_provincial
+Northumberland Hills Hospital,2.7,1.0000000000000002,well_above_provincial
+Pembroke Regional Hospital Inc.,2.7,1.0000000000000002,well_above_provincial
+Carleton Place And District Memorial Hospital,2.6,0.9000000000000001,well_above_provincial
+Almonte General Hospital,2.6,0.9000000000000001,well_above_provincial
+Kingston Health Sciences Centre-Kingston General,2.6,0.9000000000000001,well_above_provincial
+Health Sciences North-Laurentian,2.6,0.9000000000000001,well_above_provincial
+Grand River Hospital Corp-Waterloo Site,2.5,0.8,well_above_provincial
+Quinte Health - Trenton,2.5,0.8,well_above_provincial
+The Lady Minto Hospital,2.3,0.5999999999999999,well_above_provincial
+Niagara Health System-Welland County,2.3,0.5999999999999999,well_above_provincial
+Brightshores Health System-Owen Sound,2.3,0.5999999999999999,well_above_provincial
+Arnprior Regional Health,2.3,0.5999999999999999,well_above_provincial
+Hamilton Health Sciences Corp-Juravinski,2.3,0.5999999999999999,well_above_provincial
+Niagara Health System-St Catharines Gen,2.3,0.5999999999999999,well_above_provincial
+Niagara Health System-Greater Niagara,2.3,0.5999999999999999,well_above_provincial
+Guelph General Hospital,2.2,0.5000000000000002,moderately_above_provincial
+Trillium Health Partners-Credit Valley,2.2,0.5000000000000002,moderately_above_provincial
+Cornwall Community Hospital,2.2,0.5000000000000002,moderately_above_provincial
+London Hlth Sciences Ctr-Victoria Hosp,2.2,0.5000000000000002,moderately_above_provincial
+Chatham-Kent Health Alliance-Chatham,2.2,0.5000000000000002,moderately_above_provincial
+West Parry Sound Health Centre,2.2,0.5000000000000002,moderately_above_provincial
+Halton Healthcare Services Corp-Oakville,2.2,0.5000000000000002,moderately_above_provincial
+Sault Area Hospital-Sault Ste. Marie,2.2,0.5000000000000002,moderately_above_provincial
+Sioux Lookout Meno-Ya-Win Health Centre - Cntr,2.1,0.40000000000000013,moderately_above_provincial
+Halton Healthcare Services Corp-Georgetown,2.1,0.40000000000000013,moderately_above_provincial
+Stevenson Memorial Hospital Alliston,2.1,0.40000000000000013,moderately_above_provincial
+Hamilton Health Sciences Corp-General,2.1,0.40000000000000013,moderately_above_provincial
+Ross Memorial Hospital,2.1,0.40000000000000013,moderately_above_provincial
+Groves Memorial Community Hospital,2.1,0.40000000000000013,moderately_above_provincial
+Temiskaming Hospital,2.0,0.30000000000000004,moderately_above_provincial
+Blanche River Health - Kirkland,2.0,0.30000000000000004,moderately_above_provincial
+Oak Valley Health-Uxbridge Hospital,2.0,0.30000000000000004,moderately_above_provincial
+Hawkesbury And District General Hospital,2.0,0.30000000000000004,moderately_above_provincial
+Chatham-Kent Health Alliance-Wallaceburg,2.0,0.30000000000000004,moderately_above_provincial
+Ottawa Hospital (The)-General Site,2.0,0.30000000000000004,moderately_above_provincial
+Lennox and Addington County Gen Hospital,1.9,0.19999999999999996,moderately_above_provincial
+Orillia Soldiers' Memorial Hospital,1.9,0.19999999999999996,moderately_above_provincial
+West Nipissing General Hospital,1.9,0.19999999999999996,moderately_above_provincial
+Woodstock Hospital,1.9,0.19999999999999996,moderately_above_provincial
+Royal Victoria Regional Health Centre,1.9,0.19999999999999996,moderately_above_provincial
+University Health Network-General Site,1.9,0.19999999999999996,moderately_above_provincial
+St. Mary's General Hospital,1.9,0.19999999999999996,moderately_above_provincial
+Ottawa Hospital (The)-Civic Site,1.8,0.10000000000000009,moderately_above_provincial
+Lake-of-the-Woods District Hospital,1.8,0.10000000000000009,moderately_above_provincial
+Four Counties Health Services Corporation,1.8,0.10000000000000009,moderately_above_provincial
+McCausland Hospital,1.8,0.10000000000000009,moderately_above_provincial
+Erie Shores Healthcare,1.8,0.10000000000000009,moderately_above_provincial
+Tillsonburg District Memorial Hospital,1.8,0.10000000000000009,moderately_above_provincial
+Perth & Smiths Falls Dist-Smiths Falls Site,1.8,0.10000000000000009,moderately_above_provincial
+Unity Health Toronto-St. Michael's,1.8,0.10000000000000009,moderately_above_provincial
+Hamilton Health Sciences Corp-West Lincoln,1.8,0.10000000000000009,moderately_above_provincial
+Humber River Health-Wilson Site,1.7,0.0,at_or_below_provincial
+Glengarry Memorial Hospital,1.7,0.0,at_or_below_provincial
+Hopital Notre Dame Hospital (Hearst),1.7,0.0,at_or_below_provincial
+Huron Perth Healthcare Alliance-Stratford,1.7,0.0,at_or_below_provincial
+Headwaters Health Care Centre-Dufferin,1.7,0.0,at_or_below_provincial
+Hopital Montfort,1.7,0.0,at_or_below_provincial
+Timmins and District Hospital,1.7,0.0,at_or_below_provincial
+Campbellford Memorial Hospital,1.7,0.0,at_or_below_provincial
+University Health Network-Western Site,1.7,0.0,at_or_below_provincial
+Halton Healthcare Services Corp-Milton,1.7,0.0,at_or_below_provincial
+Alexandra Marine and General Hospital,1.6,-0.09999999999999987,at_or_below_provincial
+Sinai Health System-Mount Sinai Site,1.6,-0.09999999999999987,at_or_below_provincial
+Hospital for Sick Children (The),1.6,-0.09999999999999987,at_or_below_provincial
+South Bruce Grey Health Centre-Kincardine,1.6,-0.09999999999999987,at_or_below_provincial
+Quinte Health - Bancroft,1.6,-0.09999999999999987,at_or_below_provincial
+Joseph Brant Hospital,1.6,-0.09999999999999987,at_or_below_provincial
+Hanover And District Hospital,1.6,-0.09999999999999987,at_or_below_provincial
+Tor. East Hlth Ntwrk-Michael Garron Hosp,1.6,-0.09999999999999987,at_or_below_provincial
+Georgian Bay General Hosp-Midland Site,1.6,-0.09999999999999987,at_or_below_provincial
+Muskoka Algonquin Healthcare-Huntsville,1.6,-0.09999999999999987,at_or_below_provincial
+Muskoka Algonquin Healthcare-Bracebridge,1.6,-0.09999999999999987,at_or_below_provincial
+Norfolk General Hospital,1.5,-0.19999999999999996,at_or_below_provincial
+Manitouwadge General Hospital,1.5,-0.19999999999999996,at_or_below_provincial
+Deep River And District Hospital,1.5,-0.19999999999999996,at_or_below_provincial
+Oak Valley Health-Markham Stouffville Hospital,1.5,-0.19999999999999996,at_or_below_provincial
+Geraldton District Hospital,1.5,-0.19999999999999996,at_or_below_provincial
+Lakeridge Health-Ajax Site,1.5,-0.19999999999999996,at_or_below_provincial
+Kingston Health Sciences Centre-Hotel Dieu,1.5,-0.19999999999999996,at_or_below_provincial
+Scarborough Health Network-Scar.Gen.Site,1.5,-0.19999999999999996,at_or_below_provincial
+Thunder Bay Regional Hlth Sciences Ctr,1.4,-0.30000000000000004,at_or_below_provincial
+Trillium Health Partners-Mississauga,1.4,-0.30000000000000004,at_or_below_provincial
+North Wellington Health Care - Mount Forest,1.4,-0.30000000000000004,at_or_below_provincial
+The Red Lake Margaret Cochenour Memorial Hospital,1.4,-0.30000000000000004,at_or_below_provincial
+Lakeridge Health-Bowmanville Site,1.4,-0.30000000000000004,at_or_below_provincial
+Brightshores Health System-Southampton Site,1.4,-0.30000000000000004,at_or_below_provincial
+Riverside Health Care Facilities Inc. - La Verendrye,1.4,-0.30000000000000004,at_or_below_provincial
+Bluewater Health - Sarnia General Site,1.4,-0.30000000000000004,at_or_below_provincial
+Huron Perth Healthcare Alliance-St. Marys,1.4,-0.30000000000000004,at_or_below_provincial
+West Haldimand General Hospital,1.4,-0.30000000000000004,at_or_below_provincial
+Brightshores Health System-Wiarton Site,1.4,-0.30000000000000004,at_or_below_provincial
+Alexandra Hospital,1.3,-0.3999999999999999,at_or_below_provincial
+Hamilton Health Sciences Corp-McMaster,1.3,-0.3999999999999999,at_or_below_provincial
+Anson General Hospital,1.3,-0.3999999999999999,at_or_below_provincial
+Lady Dunn Health Centre,1.3,-0.3999999999999999,at_or_below_provincial
+Collingwood General And Marine Hospital,1.3,-0.3999999999999999,at_or_below_provincial
+Lakeridge Health-Port Perry Site,1.3,-0.3999999999999999,at_or_below_provincial
+Scarborough Health Network-Centenary Site,1.3,-0.3999999999999999,at_or_below_provincial
+Brightshores Health System-Markdale Site,1.3,-0.3999999999999999,at_or_below_provincial
+North Shore Health Network - Richards Landing,1.3,-0.3999999999999999,at_or_below_provincial
+Centre For Addiction And Mental Health,1.2,-0.5,at_or_below_provincial
+Trillium Health Partners-Queensway Hlth,1.2,-0.5,at_or_below_provincial
+"St. Joseph's Health Care, London",1.2,-0.5,at_or_below_provincial
+North York General Hospital,1.2,-0.5,at_or_below_provincial
+Services De Sante De Chapleau Health Services,1.2,-0.5,at_or_below_provincial
+Renfrew Victoria Hospital,1.2,-0.5,at_or_below_provincial
+Lakeridge Health-Oshawa Site,1.2,-0.5,at_or_below_provincial
+Strathroy Middlesex General Hospital,1.2,-0.5,at_or_below_provincial
+Brightshores Health System-Meaford Site,1.2,-0.5,at_or_below_provincial
+South Bruce Grey Health Centre-Walkerton,1.2,-0.5,at_or_below_provincial
+South Huron Hospital,1.2,-0.5,at_or_below_provincial
+North Shore Health Network - Blind River Site,1.2,-0.5,at_or_below_provincial
+Perth And Smiths Falls District Hospital - Perth Site,1.1,-0.5999999999999999,at_or_below_provincial
+Bingham Memorial Hospital,1.1,-0.5999999999999999,at_or_below_provincial
+Manitoulin Health Centre - Mindemoya Unit,1.1,-0.5999999999999999,at_or_below_provincial
+Manitoulin Health Centre - Little Current,1.1,-0.5999999999999999,at_or_below_provincial
+Sensenbrenner Hospital,1.1,-0.5999999999999999,at_or_below_provincial
+Riverside Health Care Facilities Inc. - Rainy River,1.1,-0.5999999999999999,at_or_below_provincial
+St. Thomas-Elgin General Hospital,1.1,-0.5999999999999999,at_or_below_provincial
+Huron Perth Healthcare Alliance-Seaforth,1.1,-0.5999999999999999,at_or_below_provincial
+St. Joseph's Health Care System-Hamilton,1.1,-0.5999999999999999,at_or_below_provincial
+North Wellington Health Care - Palmerston,1.0,-0.7,at_or_below_provincial
+Niagara Health System-Port Colborne Site,1.0,-0.7,at_or_below_provincial
+Wingham And District Hospital,1.0,-0.7,at_or_below_provincial
+St. Francis Memorial Hospital,1.0,-0.7,at_or_below_provincial
+Nipigon District Memorial Hospital,1.0,-0.7,at_or_below_provincial
+Espanola General Hospital,1.0,-0.7,at_or_below_provincial
+Niagara Health System-Fort Erie Douglas Site,1.0,-0.7,at_or_below_provincial
+St. Joseph's General Hospital,1.0,-0.7,at_or_below_provincial
+Dryden Regional Health Centre,1.0,-0.7,at_or_below_provincial
+Brightshores Health System-Lions Head Site,1.0,-0.7,at_or_below_provincial
+William Osler Health System-Civic Site,1.0,-0.7,at_or_below_provincial
+North of Superior Healthcare Group - Wilson Memorial General Hospital,1.0,-0.7,at_or_below_provincial
+Mackenzie Health-Jane Street Site,1.0,-0.7,at_or_below_provincial
+Scarborough Health Network-Birchmount Site,1.0,-0.7,at_or_below_provincial
+Mackenzie Health-Cortellucci Vaughan Hosp,0.9,-0.7999999999999999,at_or_below_provincial
+William Osler Health System-Peel Memorial,0.9,-0.7999999999999999,at_or_below_provincial
+North Shore Health Network - Thessalon Site,0.9,-0.7999999999999999,at_or_below_provincial
+Haliburton Highlands Health Services Corp - Haliburton,0.9,-0.7999999999999999,at_or_below_provincial
+Bluewater Health-Charlotte Eleanor Englehart (Petrolia),0.9,-0.7999999999999999,at_or_below_provincial
+Mattawa General Hospital,0.9,-0.7999999999999999,at_or_below_provincial
+Quinte Health - Picton,0.9,-0.7999999999999999,at_or_below_provincial
+Huron Perth Healthcare Alliance-Clinton,0.9,-0.7999999999999999,at_or_below_provincial
+Haldimand War Memorial Hospital,0.9,-0.7999999999999999,at_or_below_provincial
+Unity Health Toronto - St. Joseph's,0.9,-0.7999999999999999,at_or_below_provincial
+Blanche River Health - Englehart,0.8,-0.8999999999999999,at_or_below_provincial
+William Osler Health System-Etobicoke Site,0.8,-0.8999999999999999,at_or_below_provincial
+Mackenzie Health-Richmond Hill Hospital,0.7,-1.0,at_or_below_provincial
+South Bruce Grey Health Centre-Chesley,0.6,-1.1,at_or_below_provincial
+South Bruce Grey Health Centre-Durham,0.6,-1.1,at_or_below_provincial
+Southlake Regional Health Centre,0.5,-1.2,at_or_below_provincial
